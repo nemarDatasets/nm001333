@@ -1,0 +1,33 @@
+{
+  "onset": {
+    "Description": "Action segment start time from EMG_Labels Start_Frame using empirical trial SamplingFrequency",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Action segment duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Zero-indexed sample index within trial",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "Integer index assigned separately within each recording. Use trial_type to compare events across recordings."
+  },
+  "trial_type": {
+    "Description": "Manual material handling / isokinetic / MVC action label from EMG_Labels",
+    "Levels": {
+      "K": "Source action code K",
+      "LF": "Source action code LF",
+      "LT": "Source action code LT",
+      "MVC_window": "Maximum voluntary contraction interval from a range file",
+      "N": "Source action code N",
+      "PF": "Source action code PF",
+      "PT": "Source action code PT",
+      "W": "Source action code W"
+    },
+    "LongName": "Event category"
+  }
+}

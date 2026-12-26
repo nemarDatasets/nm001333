@@ -1,0 +1,24 @@
+{
+  "sex": {
+    "Description": "Participant biological sex (Subjs_info.xlsx)",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "age": {
+    "Description": "Participant age at acquisition",
+    "Units": "years"
+  },
+  "body_mass_kg": {
+    "Description": "Body mass",
+    "Units": "kg"
+  },
+  "body_height_cm": {
+    "Description": "Standing body height",
+    "Units": "cm"
+  },
+  "participant_id": {
+    "Description": "Unique participant label used across all tasks."
+  }
+}

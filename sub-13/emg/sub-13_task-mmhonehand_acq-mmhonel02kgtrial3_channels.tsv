@@ -1,0 +1,9 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EMG01	EMG	uV	n/a	n/a	Extensor digitorum surface EMG	758	good	n/a
+EMG02	EMG	uV	n/a	n/a	Extensor digitorum surface EMG	758	good	n/a
+EMG03	EMG	uV	n/a	n/a	Brachioradialis surface EMG	758	good	n/a
+EMG04	EMG	uV	n/a	n/a	Brachioradialis surface EMG	758	good	n/a
+EMG05	EMG	uV	n/a	n/a	Triceps brachii surface EMG	758	good	n/a
+EMG06	EMG	uV	n/a	n/a	Triceps brachii surface EMG	758	good	n/a
+EMG07	EMG	uV	n/a	n/a	Biceps brachii surface EMG	758	good	n/a
+EMG08	EMG	uV	n/a	n/a	Biceps brachii surface EMG	758	good	n/a

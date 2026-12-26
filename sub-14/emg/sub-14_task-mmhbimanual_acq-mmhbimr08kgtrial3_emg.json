@@ -1,0 +1,23 @@
+{
+  "TaskName": "mmhbimanual",
+  "Manufacturer": "Scuola Superiore Sant'Anna",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 497.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 82,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Two channels per muscle over extensor digitorum, brachioradialis, triceps brachii and biceps brachii.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 8,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Bimanual handling (mmhbimr08kgtrial3)",
+  "ManufacturersModelName": "Laboratory-developed surface EMG device",
+  "HardwareFilters": "n/a",
+  "InstitutionName": "Scuola Superiore Sant'Anna (SSSA), Pisa, Italy"
+}

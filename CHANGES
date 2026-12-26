@@ -1,2 +1,5 @@
-1.0.0 2026-12-11
+1.0.1	2026-12-26
+  - Restore 676 distinct surface EMG recordings, event tables and participant metadata from Zenodo release 10.5281/zenodo.4633087. Document channel assignments, scope, timing and license.
+
+1.0.0	2026-12-11
   - Initial BIDS release.
