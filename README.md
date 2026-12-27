@@ -36,3 +36,26 @@ The source EMG label archive contains 252 bimanual, 168 one-handed and 223 isoki
 The acquisition label preserves the source condition in lowercase without separators. The prefixes mmhbim, mmhone, isokin and mvc identify the four activities. The l and r codes retain the source side, kg gives load, trial gives repetition, bpm gives pacing and st denotes a static trial. MVC labels retain the source grouping (all or the corresponding activity).
 
 The event tables contain 10,643 intervals. Start_Frame was converted from one-based indexing to a zero-based sample index. End_Frame was treated as inclusive. Two source rows with the end before the start were omitted. Some source intervals overlap. Use trial_type for the source action codes and MVC_window for calibration ranges. Numeric value codes are local to each recording.
+
+## Ethics Statement
+
+No institutional ethics committee approval number is stated in the upstream release metadata.
+
+## File Layout
+
+```text
+dataset_description.json
+participants.tsv
+participants.json
+README.md
+CHANGES
+LICENSE
+sub-<label>/
+  emg/
+    sub-<label>_task-*_emg.*
+    sub-<label>_task-*_channels.tsv
+    sub-<label>_task-*_events.tsv
+derivatives/
+  neuralreport/
+    report.html
+```
