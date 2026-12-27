@@ -1,3 +1,6 @@
+1.0.2	2026-12-27
+  - Clarify trial and file counts and explain how the BDF sampling rate differs from the MATLAB guide estimate.
+
 1.0.1	2026-12-26
   - Restore 676 distinct surface EMG recordings, event tables and participant metadata from Zenodo release 10.5281/zenodo.4633087. Document channel assignments, scope, timing and license.
 
