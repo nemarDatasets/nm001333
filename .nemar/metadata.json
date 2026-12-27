@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Manual Material Handling Dataset for Biomechanical and Ergonomics Analysis.",
-  "description": "A BIDS conversion of the raw surface EMG subset of a manual material handling dataset, containing 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during one- and two-handed load handling, isokinetic movements and maximum voluntary contraction calibration. Event tables mark task intervals, and the recordings support biomechanical and ergonomic analysis.",
-  "methods_description": "Eight raw surface EMG channels covering the extensor digitorum, brachioradialis, triceps brachii and biceps brachii were recorded with a laboratory-developed acquisition system. The source CSV files were converted to 24-bit BDF in microvolts, with each file's sampling frequency estimated from its timestamps (367-1006 Hz). Event intervals from the source label archives were converted to zero-based sample indices. Filtering, rectification and normalization were not applied.",
+  "description": "A BIDS conversion of the raw surface EMG subset from the Manual Material Handling dataset, with 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during one- and two-handed load handling, isokinetic movements and maximum voluntary contraction calibration. Event annotations mark the source action codes and calibration windows for biomechanical and ergonomic analysis.",
+  "methods_description": "Eight raw EMG channels covering the extensor digitorum, brachioradialis, triceps brachii and biceps brachii were converted from the source CSV files to 24-bit BDF in microvolts. The sampling frequency of each file (367-1006 Hz) was estimated from the millisecond timestamps. Source event intervals were converted to zero-based sample indices. No filtering, rectification or normalization was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,7 +39,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "EMG"
+      "term": "surface EMG"
     },
     {
       "term": "manual material handling"
@@ -94,5 +94,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "f63c02d2795b7b6867b6438e7b5e981d44f84ad7be51db88003129ee64428017"
+  "source_hash": "21c8cad8dcc755b787d0739909c97529b842838a00d920d9e0789857ede3f87b"
 }
