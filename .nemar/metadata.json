@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Manual Material Handling Dataset for Biomechanical and Ergonomics Analysis.",
+  "description": "A BIDS conversion of the raw surface EMG subset of a manual material handling dataset, with 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during one- and two-handed load handling, isokinetic movements and maximum voluntary contraction calibration. Event annotations and participant characteristics from the original Zenodo release are included to support biomechanical and ergonomic analysis.",
+  "methods_description": "Eight upper-limb surface EMG channels (extensor digitorum, brachioradialis, triceps brachii, biceps brachii) were recorded with a laboratory-developed acquisition system during lifting, lowering and carrying tasks, isokinetic lifts and MVC calibration. Source CSV data were converted to 24-bit BDF in microvolts, with per-file sampling frequency (367-1006 Hz) estimated from the timestamps. Event intervals were taken from the source label files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Giulia Bassani": {
       "orcid": "0000-0002-8359-6166",
@@ -27,6 +32,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "manual material handling"
+    },
+    {
+      "term": "ergonomics"
+    },
+    {
+      "term": "biomechanics"
+    },
+    {
+      "term": "isokinetic"
+    },
+    {
+      "term": "upper limb"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4633087",
@@ -49,14 +79,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Manual Material Handling Dataset for Biomechanical and Ergonomics Analysis.",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "641 MB (678 files)"
   ],
@@ -67,32 +94,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "A BIDS conversion of the raw surface EMG subset of a manual material handling dataset for biomechanical and ergonomic analysis. It contains 676 continuous BDF recordings from 14 participants, with eight upper-limb EMG channels. Recordings cover one- and two-handed load handling, isokinetic movements and maximum voluntary contraction calibration, with annotated event intervals.",
-  "methods_description": "Eight upper-limb surface EMG channels (extensor digitorum, brachioradialis, triceps brachii, biceps brachii) were recorded with a laboratory-developed acquisition system. The source CSV data were converted to 24-bit BDF in microvolts. The sampling frequency was estimated per file (367-1006 Hz) from the time column. Event intervals were converted to zero-based sample indices.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "manual material handling"
-    },
-    {
-      "term": "ergonomics"
-    },
-    {
-      "term": "biomechanics"
-    },
-    {
-      "term": "upper limb"
-    },
-    {
-      "term": "isokinetic"
-    }
-  ],
-  "source_hash": "2043e44ad0b8f52e097bcda9cffc263eeed20a9f4e818019bdea9259a53b8833"
+  "source_hash": "53059176668002dcd976b033a8e61c80a74d9193301bd5719f666d662ef23185"
 }
