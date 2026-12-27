@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Manual Material Handling Dataset for Biomechanical and Ergonomics Analysis.",
-  "description": "A BIDS conversion of the raw surface EMG subset of a manual material handling dataset, with 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during one- and two-handed load handling, isokinetic movements and maximum voluntary contraction calibration. Event annotations and participant characteristics from the original Zenodo release are included to support biomechanical and ergonomic analysis.",
-  "methods_description": "Eight upper-limb surface EMG channels (extensor digitorum, brachioradialis, triceps brachii, biceps brachii) were recorded with a laboratory-developed acquisition system during lifting, lowering and carrying tasks, isokinetic lifts and MVC calibration. Source CSV data were converted to 24-bit BDF in microvolts, with per-file sampling frequency (367-1006 Hz) estimated from the timestamps. Event intervals were taken from the source label files.",
+  "description": "A BIDS conversion of the raw surface EMG subset of the Manual Material Handling dataset, comprising 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during one- and two-handed load handling, isokinetic lifts, and maximum voluntary contraction calibration. Event tables provide annotated action intervals to support biomechanical and ergonomic analyses.",
+  "methods_description": "Eight raw surface EMG channels (extensor digitorum, brachioradialis, triceps brachii, biceps brachii) were recorded with a laboratory-developed acquisition system during manual material handling, isokinetic and MVC tasks. The source CSV files were converted to 24-bit BDF in microvolts, with per-file sampling frequency (367-1006 Hz) estimated from the timestamps. Event intervals from the source label files were converted to zero-based sample indices.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,18 +34,20 @@
   },
   "keywords": [
     {
-      "term": "EMG"
-    },
-    {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
+      "term": "EMG"
+    },
+    {
       "term": "manual material handling"
     },
     {
-      "term": "ergonomics"
+      "term": "Ergonomics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006804"
     },
     {
       "term": "biomechanics"
@@ -94,5 +96,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "53059176668002dcd976b033a8e61c80a74d9193301bd5719f666d662ef23185"
+  "source_hash": "0f6a01fb200ce3c9a122a51559f0d210bfce9c2e4952daf2f489e995af4345bc"
 }
