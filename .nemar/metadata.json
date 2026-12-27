@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Manual Material Handling Dataset for Biomechanical and Ergonomics Analysis.",
-  "description": "A BIDS conversion of the raw surface EMG subset of the Manual Material Handling dataset, comprising 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during one- and two-handed load handling, isokinetic lifts, and maximum voluntary contraction calibration. Event tables provide annotated action intervals to support biomechanical and ergonomic analyses.",
-  "methods_description": "Eight raw surface EMG channels (extensor digitorum, brachioradialis, triceps brachii, biceps brachii) were recorded with a laboratory-developed acquisition system during manual material handling, isokinetic and MVC tasks. The source CSV files were converted to 24-bit BDF in microvolts, with per-file sampling frequency (367-1006 Hz) estimated from the timestamps. Event intervals from the source label files were converted to zero-based sample indices.",
+  "description": "A BIDS conversion of the raw surface EMG subset of a manual material handling dataset, containing 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during one- and two-handed load handling, isokinetic movements and maximum voluntary contraction calibration. Event tables mark task intervals, and the recordings support biomechanical and ergonomic analysis.",
+  "methods_description": "Eight raw surface EMG channels covering the extensor digitorum, brachioradialis, triceps brachii and biceps brachii were recorded with a laboratory-developed acquisition system. The source CSV files were converted to 24-bit BDF in microvolts, with each file's sampling frequency estimated from its timestamps (367-1006 Hz). Event intervals from the source label archives were converted to zero-based sample indices. Filtering, rectification and normalization were not applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -45,9 +45,7 @@
       "term": "manual material handling"
     },
     {
-      "term": "Ergonomics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006804"
+      "term": "ergonomics"
     },
     {
       "term": "biomechanics"
@@ -96,5 +94,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "0f6a01fb200ce3c9a122a51559f0d210bfce9c2e4952daf2f489e995af4345bc"
+  "source_hash": "f63c02d2795b7b6867b6438e7b5e981d44f84ad7be51db88003129ee64428017"
 }
