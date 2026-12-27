@@ -59,3 +59,8 @@ derivatives/
   neuralreport/
     report.html
 ```
+
+## Signal Scale and Duplicate Check (2026-12-27)
+
+- **`sub-07` weaker recordings:** Compared against `sub-07_task-mmhbimanual_acq-mmhbimr12kgtrial3_emg.bdf` (`max_abs=5.540e-02`, `rms=2.795e-02`), five recordings show substantially weaker amplitudes (`mmhbimr08kgtrial3`: `rms=5.793e-04`, `mmhbimr12kgtrial1`: `rms=5.074e-04`, `mmhbimr12kgtrial2`: `rms=7.538e-04`, `isokinr02kg40bpm`: `rms=3.492e-05`, `isokinr02kgst`: `rms=3.254e-05`; ~37x–860x weaker). No rescaling was applied pending verification against the upstream Zenodo `10.5281/zenodo.4633087` source CSVs (automated API download returned HTTP 403).
+- **`sub-11` repeated MVC signal:** `sub-11_task-mvc_acq-mvcisokinl_emg.bdf` and `sub-11_task-mvc_acq-mvcmmhbiml_emg.bdf` have bit-identical sample arrays (`shape=(8, 25150)`, `max_diff=0.0`), while their companion `*_events.tsv` files define distinct `MVC_window` onsets (`4.969 s` / sample `4999` vs `4.572 s` / sample `4599`). Both files are retained pending upstream CSV verification.
