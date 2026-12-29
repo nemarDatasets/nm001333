@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T12:25:49+00:00",
-  "dataset_id": "Manual Material Handling",
+  "generated_at": "2026-12-29T18:27:37+00:00",
+  "dataset_id": "nm001333",
   "dataset_title": "Manual Material Handling Dataset for Biomechanical and Ergonomics Analysis.",
   "modality": "emg",
   "wrapper_class": "BidsEmg",
@@ -479,7 +479,7 @@
       "study": "BidsEmg",
       "task": "Other",
       "device": "EMG",
-      "report": "bidsemg/bidsemg_light_20261226T122530Z_validation.html",
+      "report": "bidsemg/bidsemg_light_20261229T182729Z_validation.html",
       "snapshot_key": "bidsemg_light",
       "figures": {},
       "primary": null,
@@ -497,36 +497,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "92a85ed31597ced4",
+      "cache_root": "b481b0f1b1f9981a",
       "complete": true
     },
-    "generated_at": "2026-12-26T12:25:30+00:00",
-    "invocation_id": "ae4cae2e02fa44d2a1a0372c5f62fe42",
+    "generated_at": "2026-12-29T18:27:29+00:00",
+    "invocation_id": "12c5c794d32f4466946184621fb46bcc",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00042657554149627686,
-        "overview": 0.001806497573852539,
-        "data_volume": 0.007110953330993652,
-        "study_overview": 0.5821374356746674,
-        "sensor3d": 0.00036166608333587646,
-        "events": 0.3376448005437851,
-        "evoked": 1.2964010238647461e-05,
-        "decoding": 6.22868537902832e-06,
-        "drop_grid": 7.033348083496094e-06,
-        "encoding": 6.780028343200684e-06,
-        "connectivity": 6.109476089477539e-06,
-        "config": 0.01039975881576538,
-        "runtime": 0.00025084614753723145
+        "verdict": 0.00020138919353485107,
+        "overview": 0.0007181167602539062,
+        "data_volume": 0.0031217634677886963,
+        "study_overview": 0.2603212147951126,
+        "sensor3d": 0.00022821128368377686,
+        "events": 0.15027202665805817,
+        "evoked": 6.705522537231445e-06,
+        "decoding": 2.16066837310791e-06,
+        "drop_grid": 2.9355287551879883e-06,
+        "encoding": 3.725290298461914e-06,
+        "connectivity": 3.129243850708008e-06,
+        "config": 0.00590042769908905,
+        "runtime": 0.00020597875118255615
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-26T12:25:30+00:00",
+      "recorded_at": "2026-12-29T18:27:29+00:00",
       "context": {
         "study": "BidsEmg",
         "task": null,
@@ -534,19 +534,19 @@
         "cluster": "inline",
         "analysis": "ccecfeee5b705b8e069d7a6ae7b9e477d4d43420b67cc967b8536a2e171b0665"
       },
-      "total_s": 8.080965340137482,
-      "accounted_s": 7.797748416662216,
-      "overhead_s": 0.2832169234752655,
+      "total_s": 3.859870806336403,
+      "accounted_s": 3.745750829577446,
+      "overhead_s": 0.11411997675895691,
       "phases": {
-        "events loading (Study.run)": 6.117015972733498,
-        "events url map": 0.6497009545564651,
-        "figures build": 0.003140568733215332,
-        "verdict": 0.0016418099403381348,
-        "report + figures": 1.0262491106987
+        "events loading (Study.run)": 3.0899651050567627,
+        "events url map": 0.17317017912864685,
+        "figures build": 0.0007709264755249023,
+        "verdict": 0.0002843886613845825,
+        "report + figures": 0.48156023025512695
       },
       "steps": {}
     },
-    "single_file_report": "bidsemg/bidsemg_light_20261226T122530Z_validation.single.html"
+    "single_file_report": "bidsemg/bidsemg_light_20261229T182729Z_validation.single.html"
   },
   "failures": []
 }
