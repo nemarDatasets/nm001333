@@ -1,3 +1,8 @@
+1.0.4	2026-12-29
+  - Corrected the BDF scale of five sub-07 recordings (factor 1000) against the source CSV files.
+  - Added the ethics committee approval (application 10/2019) and informed consent statement from the companion paper.
+  - Explained the identical sub-11 isokinetic and two-handed MVC signals from the source files and label files.
+
 1.0.3	2026-12-27
 	- Harmonized isokinetic event value codes (K=1, LT=2, N=3, PT=4) across 167 *_events.tsv files and updated README.md to document the mapping.
 	- Added factual ## Ethics Statement and ## File Layout sections to README.md.

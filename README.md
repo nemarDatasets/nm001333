@@ -37,9 +37,13 @@ The acquisition label preserves the source condition in lowercase without separa
 
 The event tables contain 10,643 intervals. Start_Frame was converted from one-based indexing to a zero-based sample index. End_Frame was treated as inclusive. Two source rows with the end before the start were omitted. Some source intervals overlap. Use trial_type for the source action codes and MVC_window for calibration ranges. In the 223 isokinetic *_events.tsv files (167 updated to remove per-recording numbering differences), numeric value codes are harmonized to a single consistent mapping: K=1, LT=2, N=3, PT=4. Numeric value codes for other tasks remain local to each task/recording.
 
-## Ethics Statement
+## Ethics
 
-No institutional ethics committee approval number is stated in the upstream release metadata.
+The [companion paper](https://doi.org/10.1109/JSEN.2021.3113123) (Bassani, Filippeschi and Avizzano, IEEE Sensors Journal 21(21), 2021) states:
+
+> Approval of all ethical and experimental procedures and protocols was granted by the Joint Ethics Committee of Scuola Superiore Sant'Anna and Scuola Normale Superiore under Application No. 10/2019.
+
+Its Experimental Protocol section states that, before the experiment, participants received an information sheet about the protocol and goals "and they signed an informed consent form."
 
 ## File Layout
 
@@ -60,7 +64,7 @@ derivatives/
     report.html
 ```
 
-## Signal Scale and Duplicate Check (2026-12-27)
+## Signal Scale and Duplicate Check
 
-- **`sub-07` weaker recordings:** Compared against `sub-07_task-mmhbimanual_acq-mmhbimr12kgtrial3_emg.bdf` (`max_abs=5.540e-02`, `rms=2.795e-02`), five recordings show substantially weaker amplitudes (`mmhbimr08kgtrial3`: `rms=5.793e-04`, `mmhbimr12kgtrial1`: `rms=5.074e-04`, `mmhbimr12kgtrial2`: `rms=7.538e-04`, `isokinr02kg40bpm`: `rms=3.492e-05`, `isokinr02kgst`: `rms=3.254e-05`; ~37x–860x weaker). No rescaling was applied pending verification against the upstream Zenodo `10.5281/zenodo.4633087` source CSVs (automated API download returned HTTP 403).
-- **`sub-11` repeated MVC signal:** `sub-11_task-mvc_acq-mvcisokinl_emg.bdf` and `sub-11_task-mvc_acq-mvcmmhbiml_emg.bdf` have bit-identical sample arrays (`shape=(8, 25150)`, `max_diff=0.0`), while their companion `*_events.tsv` files define distinct `MVC_window` onsets (`4.969 s` / sample `4999` vs `4.572 s` / sample `4599`). Both files are retained pending upstream CSV verification.
+- **`sub-07` scale correction:** `mmhbimr08kgtrial3`, `mmhbimr12kgtrial1`, `mmhbimr12kgtrial2`, `isokinr02kg40bpm` and `isokinr02kgst` (all right arm) had been converted 1000 times too small. Their BDF calibration now matches the source CSV `Raw_V_*` columns read as volts, as in the other recordings of this participant; digital samples are unchanged. In the source CSVs themselves, the three two-handed files are still much larger than most `sub-07` files (largest absolute values 1.6-2.0 V, against 0.15 V or less), while the two isokinetic files are in the usual range. The deposit does not explain the three large recordings, so inspect them before amplitude analysis.
+- **`sub-11` repeated MVC signal:** `mvcisokinl` and `mvcmmhbiml` hold the same signal because the two source files in Zenodo `EMG_Data.7z` (`Subj_11_MVC_Isokin_L_EMG_data.csv` and `Subj_11_MVC_MMH_Bim_L_EMG_data.csv`) are identical (same size, CRC 99A600C5). The authors' label files give them different windows (frames 5000-7000 for isokinetic, 4600-6600 for two-handed handling), and each `events.tsv` follows its own label file. The deposit does not say in which of the two acquisitions the signal was recorded, so treat these as one recording with two analysis windows, not as independent calibrations. The right-arm pair is also identical, with the same window (frames 2000-4000), and only one copy is included.
