@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Manual Material Handling Dataset for Biomechanical and Ergonomics Analysis.",
-  "description": "A BIDS conversion of the raw surface EMG subset from the Manual Material Handling dataset, with 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during one- and two-handed load handling, isokinetic movements and maximum voluntary contraction calibration. Event annotations mark the source action codes and calibration windows for biomechanical and ergonomic analysis.",
-  "methods_description": "Eight raw EMG channels covering the extensor digitorum, brachioradialis, triceps brachii and biceps brachii were converted from the source CSV files to 24-bit BDF in microvolts. The sampling frequency of each file (367-1006 Hz) was estimated from the millisecond timestamps. Source event intervals were converted to zero-based sample indices. No filtering, rectification or normalization was applied.",
+  "description": "A BIDS conversion of the surface EMG subset of a manual material handling dataset, with 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during bimanual and one-handed load handling, isokinetic movements and maximum voluntary contraction calibration. Event annotations mark the source action intervals and calibration windows to support biomechanical and ergonomic analysis.",
+  "methods_description": "Eight raw surface EMG channels covering the extensor digitorum, brachioradialis, triceps brachii and biceps brachii were recorded with a laboratory-developed acquisition system. Participants performed lifting, lowering and carrying tasks, isokinetic lifts and MVC calibrations. Source CSV data were converted to 24-bit BDF in microvolts, with sampling frequency estimated per file (367-1006 Hz). Event intervals from the source label files were converted to zero-based sample indices.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,22 +39,24 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "surface EMG"
+      "term": "EMG"
     },
     {
       "term": "manual material handling"
     },
     {
-      "term": "ergonomics"
+      "term": "Ergonomics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006804"
     },
     {
-      "term": "biomechanics"
+      "term": "Biomechanical Phenomena",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001696"
     },
     {
-      "term": "isokinetic"
-    },
-    {
-      "term": "upper limb"
+      "term": "isokinetic exercise"
     }
   ],
   "related_identifiers": [
@@ -85,7 +87,7 @@
     "emg"
   ],
   "sizes": [
-    "641 MB (678 files)"
+    "645 MB (683 files)"
   ],
   "formats": [
     ".bdf",
@@ -94,5 +96,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "21c8cad8dcc755b787d0739909c97529b842838a00d920d9e0789857ede3f87b"
+  "source_hash": "8dc4b80b51a061cf455de2f5033ac263567dbea027fa21eba353378d91352aee"
 }
