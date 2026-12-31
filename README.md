@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001333-blue)](https://doi.org/10.82901/nemar.nm001333)
+
 # Manual Material Handling Dataset for Biomechanical and Ergonomics Analysis.
 
 This raw surface EMG subset contains 676 distinct continuous BDF recordings from all 14 participants. The eight EMG channels cover the upper limb during load handling, isokinetic movements and calibration. The BDF records span 47,623 seconds (13.23 hours), including end padding marked BAD_ACQ_SKIP. Exclude those intervals from analysis.
