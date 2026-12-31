@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Manual Material Handling Dataset for Biomechanical and Ergonomics Analysis.",
-  "description": "A BIDS conversion of the surface EMG subset of a manual material handling dataset, with 676 continuous BDF recordings from 14 participants. Eight upper-limb EMG channels were recorded during bimanual and one-handed load handling, isokinetic movements and maximum voluntary contraction calibration. Event annotations mark the source action intervals and calibration windows to support biomechanical and ergonomic analysis.",
-  "methods_description": "Eight raw surface EMG channels covering the extensor digitorum, brachioradialis, triceps brachii and biceps brachii were recorded with a laboratory-developed acquisition system. Participants performed lifting, lowering and carrying tasks, isokinetic lifts and MVC calibrations. Source CSV data were converted to 24-bit BDF in microvolts, with sampling frequency estimated per file (367-1006 Hz). Event intervals from the source label files were converted to zero-based sample indices.",
+  "description": "Surface EMG recordings from 14 participants performing manual material handling tasks, including bimanual and one-handed load handling, isokinetic lifts, and maximum voluntary contraction calibrations. The dataset comprises 676 continuous BDF recordings with eight upper-limb EMG channels (about 13.2 hours), with event annotations for task intervals. It supports biomechanical and ergonomic analysis of muscular activity during lifting, lowering and carrying.",
+  "methods_description": "Eight raw surface EMG channels covering extensor digitorum, brachioradialis, triceps brachii and biceps brachii were recorded with a laboratory-developed acquisition system. Source CSV data were converted to 24-bit BDF in microvolts, with sampling frequency (367-1006 Hz) estimated from timestamps. Event intervals from the authors' label files were converted to BIDS events tables. Each participant performed 37 trials: 21 load handling and 16 one-handed isokinetic lifts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -56,7 +56,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001696"
     },
     {
-      "term": "isokinetic exercise"
+      "term": "isokinetic"
+    },
+    {
+      "term": "upper limb"
     }
   ],
   "related_identifiers": [
@@ -87,7 +90,7 @@
     "emg"
   ],
   "sizes": [
-    "645 MB (683 files)"
+    "641 MB (677 files)"
   ],
   "formats": [
     ".bdf",
@@ -96,5 +99,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "8dc4b80b51a061cf455de2f5033ac263567dbea027fa21eba353378d91352aee"
+  "source_hash": "d1f92be7656bb62f284319ddc0aa0e9dd1335376288d3313a4f018b842c5d07a"
 }
