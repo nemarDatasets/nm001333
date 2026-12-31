@@ -29,5 +29,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "Approval of all ethical and experimental procedures and protocols was granted by the Joint Ethics Committee of Scuola Superiore Sant'Anna and Scuola Normale Superiore under Application No. 10/2019 (Bassani, Filippeschi and Avizzano 2021, doi:10.1109/JSEN.2021.3113123). Participants signed an informed consent form."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001333"
 }
